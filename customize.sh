@@ -4,12 +4,13 @@ command -v ui_print >/dev/null 2>&1 || ui_print() { echo "$1"; }
 print_modname() {
   ui_print "***********************************************"
   ui_print "           Auto USB"
-  ui_print "    原谅我词不达意 但真的很高兴遇见你"
+  ui_print "     一定要有所失才有所悟吗"
   ui_print "***********************************************"
-  ui_print "         ____  _"
-  ui_print "        / ___|| |__ _   _ ___"
-  ui_print "        \___ \| '_ \| | | |/ _ \\"
-  ui_print "        |____/|_| |_|\__,_|\___/"
+  ui_print "                ___           "
+  ui_print "               | _ \__ _ _  _ "
+  ui_print "               |   / _\` | || | "
+  ui_print "               |_|_\__,_|\_, | "
+  ui_print "                         |___/ "
   ui_print "***********************************************"
 }
 
