@@ -1,7 +1,7 @@
 id=autousb
 name=Auto USB
-version=1.1.0
-versionCode=10100
+version=1.1.1
+versionCode=10101
 author=Shuoh118
 description=Plug in to automatically turn on USB Automatically turns off when unplugged
 webui=1

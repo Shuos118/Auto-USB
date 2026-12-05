@@ -38,7 +38,7 @@ const host = findBridge()
 export const isMMRL = Boolean(win.mmrl)
 export const isDemo = !host && !isMMRL
 export const needsGrant = isMMRL && !host
-export const bridgeName = host ? host.name.split('.')[0] : '浏览器预览'
+export const bridgeName = host ? host.name.split('.')[0] : 'preview'
 
 export const mmrlDark = (() => {
   try {
@@ -97,7 +97,7 @@ export function exec(command) {
     return Promise.resolve({
       code: -1,
       out: '',
-      err: '当前 WebUI 没有 root shell 权限，请在 MMRL 中允许「高级 KernelSU API」',
+      err: 'No root shell. Allow the Advanced KernelSU API for this module in MMRL.',
     })
   }
 
@@ -223,7 +223,7 @@ export async function getState() {
   const result = await exec(`${CTL} state`)
   const data = parseState(result.out)
   if (!result.out || data.enabled === undefined || data.daemon === undefined) {
-    return { error: result.err || result.out || '模块未响应', result }
+    return { error: result.err || result.out || '', result }
   }
   return { data, result }
 }
@@ -273,7 +273,7 @@ const demo = {
   daemon: '4210',
   usb: 'configured',
   functions: 'none',
-  version: '1.1.0',
+  version: '1.1.1',
   dir: 1,
   disable: 0,
   uid: '0',

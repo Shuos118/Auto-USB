@@ -4,6 +4,6 @@ name: Auto USB
 summary: Plug in to automatically turn on USB Automatically turns off when unplugged
 description: README.md
 license: GPL-3.0-or-later
-homepage: https://github.com/Shuoh118/Auto-USB
-support: https://github.com/Shuoh118/Auto-USB/issues
+homepage: https://github.com/Shuos118/Auto-USB
+support: https://github.com/Shuos118/Auto-USB/issues
 icon: icon.png
