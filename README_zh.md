@@ -27,6 +27,10 @@ Magisk / KernelSU / APatch 通用
 | KernelSU / KernelSU Next | 模块卡片 → WebUI |
 | APatch | 模块卡片 → WebUI |
 | Magisk | 安装 [MMRL](https://github.com/MMRLApp/MMRL)，并允许 **高级 KernelSU API** |
+内置语言面板，默认跟随系统语言，可手动指定：简体中文、繁體中文、English、
+日本語、한국어、Русский、Español、Deutsch、Français、Português。
+
+诊断信息里可以看到当前 USB 调试状态和已授权主机数量。
 
 ## 构建
 

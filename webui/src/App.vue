@@ -372,7 +372,7 @@ const diagnostics = computed(() => [
   [t('diag.bridge'), isDemo ? t('env.demo') : bridgeName],
   [t('diag.uid'), state.uid || '—'],
   [t('diag.moddir'), '/data/adb/modules/autousb'],
-  [t('diag.version'), state.version || '1.1.1'],
+  [t('diag.version'), state.version || '1.1.2'],
   [
     t('diag.moduleState'),
     moduleEnabled.value ? t('diag.enabled') : t('diag.disabled'),

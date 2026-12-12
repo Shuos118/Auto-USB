@@ -119,8 +119,8 @@ export const MESSAGES = {
     'diag.moduleState': '模块状态',
     'diag.daemon': '守护进程',
     'diag.usb': 'USB 连接',
-  'diag.adb': 'USB 调试',
-  'diag.adbKeys': '已授权主机',
+    'diag.adb': 'USB 调试',
+    'diag.adbKeys': '已授权主机',
     'diag.current': '当前组合',
     'diag.target': '目标组合',
     'diag.mode': '运行模式',
@@ -157,7 +157,6 @@ export const MESSAGES = {
     'sponsor.close': '关闭',
 
     'lang.title': '语言',
-    'lang.hint': '默认跟随系统语言',
     'lang.auto': '跟随系统',
   },
 
@@ -260,8 +259,8 @@ export const MESSAGES = {
     'diag.moduleState': '模組狀態',
     'diag.daemon': '守護程序',
     'diag.usb': 'USB 連線',
-  'diag.adb': 'USB 偵錯',
-  'diag.adbKeys': '已授權主機',
+    'diag.adb': 'USB 偵錯',
+    'diag.adbKeys': '已授權主機',
     'diag.current': '目前組合',
     'diag.target': '目標組合',
     'diag.mode': '執行模式',
@@ -298,7 +297,6 @@ export const MESSAGES = {
     'sponsor.close': '關閉',
 
     'lang.title': '語言',
-    'lang.hint': '預設跟隨系統語言',
     'lang.auto': '跟隨系統',
   },
 
@@ -401,8 +399,8 @@ export const MESSAGES = {
     'diag.moduleState': 'Module state',
     'diag.daemon': 'Daemon',
     'diag.usb': 'USB link',
-  'diag.adb': 'USB debugging',
-  'diag.adbKeys': 'Authorized hosts',
+    'diag.adb': 'USB debugging',
+    'diag.adbKeys': 'Authorized hosts',
     'diag.current': 'Current combination',
     'diag.target': 'Target combination',
     'diag.mode': 'Operating mode',
@@ -440,7 +438,6 @@ export const MESSAGES = {
     'sponsor.close': 'Close',
 
     'lang.title': 'Language',
-    'lang.hint': 'Follows the system language',
     'lang.auto': 'Follow system',
   },
 
@@ -543,8 +540,8 @@ export const MESSAGES = {
     'diag.moduleState': 'モジュール状態',
     'diag.daemon': 'デーモン',
     'diag.usb': 'USB 接続',
-  'diag.adb': 'USB デバッグ',
-  'diag.adbKeys': '認証済みホスト',
+    'diag.adb': 'USB デバッグ',
+    'diag.adbKeys': '認証済みホスト',
     'diag.current': '現在の構成',
     'diag.target': '目標の構成',
     'diag.mode': '動作モード',
@@ -582,7 +579,6 @@ export const MESSAGES = {
     'sponsor.close': '閉じる',
 
     'lang.title': '言語',
-    'lang.hint': '既定ではシステム言語に従います',
     'lang.auto': 'システムに従う',
   },
 
@@ -685,8 +681,8 @@ export const MESSAGES = {
     'diag.moduleState': '모듈 상태',
     'diag.daemon': '데몬',
     'diag.usb': 'USB 연결',
-  'diag.adb': 'USB 디버깅',
-  'diag.adbKeys': '인증된 호스트',
+    'diag.adb': 'USB 디버깅',
+    'diag.adbKeys': '인증된 호스트',
     'diag.current': '현재 조합',
     'diag.target': '대상 조합',
     'diag.mode': '동작 모드',
@@ -724,7 +720,6 @@ export const MESSAGES = {
     'sponsor.close': '닫기',
 
     'lang.title': '언어',
-    'lang.hint': '기본값은 시스템 언어입니다',
     'lang.auto': '시스템 따르기',
   },
 
@@ -827,6 +822,8 @@ export const MESSAGES = {
     'diag.moduleState': 'Состояние модуля',
     'diag.daemon': 'Демон',
     'diag.usb': 'Связь USB',
+    'diag.adb': 'Отладка USB',
+    'diag.adbKeys': 'Авторизованные хосты',
     'diag.current': 'Текущая комбинация',
     'diag.target': 'Целевая комбинация',
     'diag.mode': 'Режим работы',
@@ -864,7 +861,6 @@ export const MESSAGES = {
     'sponsor.close': 'Закрыть',
 
     'lang.title': 'Язык',
-    'lang.hint': 'По умолчанию — как в системе',
     'lang.auto': 'Как в системе',
   },
 
@@ -967,6 +963,8 @@ export const MESSAGES = {
     'diag.moduleState': 'Estado del módulo',
     'diag.daemon': 'Daemon',
     'diag.usb': 'Enlace USB',
+    'diag.adb': 'Depuración USB',
+    'diag.adbKeys': 'Hosts autorizados',
     'diag.current': 'Combinación actual',
     'diag.target': 'Combinación objetivo',
     'diag.mode': 'Modo de ejecución',
@@ -1004,7 +1002,6 @@ export const MESSAGES = {
     'sponsor.close': 'Cerrar',
 
     'lang.title': 'Idioma',
-    'lang.hint': 'Sigue el idioma del sistema',
     'lang.auto': 'Seguir el sistema',
   },
 
@@ -1107,6 +1104,8 @@ export const MESSAGES = {
     'diag.moduleState': 'Modulstatus',
     'diag.daemon': 'Daemon',
     'diag.usb': 'USB-Verbindung',
+    'diag.adb': 'USB-Debugging',
+    'diag.adbKeys': 'Autorisierte Hosts',
     'diag.current': 'Aktuelle Kombination',
     'diag.target': 'Zielkombination',
     'diag.mode': 'Betriebsmodus',
@@ -1144,7 +1143,6 @@ export const MESSAGES = {
     'sponsor.close': 'Schließen',
 
     'lang.title': 'Sprache',
-    'lang.hint': 'Standardmäßig Systemsprache',
     'lang.auto': 'Systemsprache',
   },
 
@@ -1247,6 +1245,8 @@ export const MESSAGES = {
     'diag.moduleState': 'État du module',
     'diag.daemon': 'Démon',
     'diag.usb': 'Lien USB',
+    'diag.adb': 'Débogage USB',
+    'diag.adbKeys': 'Hôtes autorisés',
     'diag.current': 'Combinaison actuelle',
     'diag.target': 'Combinaison cible',
     'diag.mode': 'Mode de fonctionnement',
@@ -1284,7 +1284,6 @@ export const MESSAGES = {
     'sponsor.close': 'Fermer',
 
     'lang.title': 'Langue',
-    'lang.hint': 'Suit la langue du système',
     'lang.auto': 'Suivre le système',
   },
 
@@ -1387,6 +1386,8 @@ export const MESSAGES = {
     'diag.moduleState': 'Estado do módulo',
     'diag.daemon': 'Daemon',
     'diag.usb': 'Conexão USB',
+    'diag.adb': 'Depuração USB',
+    'diag.adbKeys': 'Hosts autorizados',
     'diag.current': 'Combinação atual',
     'diag.target': 'Combinação de destino',
     'diag.mode': 'Modo de operação',
@@ -1424,7 +1425,6 @@ export const MESSAGES = {
     'sponsor.close': 'Fechar',
 
     'lang.title': 'Idioma',
-    'lang.hint': 'Segue o idioma do sistema',
     'lang.auto': 'Seguir o sistema',
   },
 }

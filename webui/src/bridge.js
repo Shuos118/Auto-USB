@@ -273,7 +273,7 @@ const demo = {
   daemon: '4210',
   usb: 'configured',
   functions: 'none',
-  version: '1.1.1',
+  version: '1.1.2',
   dir: 1,
   disable: 0,
   uid: '0',

@@ -26,6 +26,12 @@ Open the module in a WebUI and pick a mode: MTP / PTP / USB Ethernet / MIDI / Ch
 | KernelSU / KernelSU Next | Module card → WebUI |
 | APatch | Module card → WebUI |
 | Magisk | Install [MMRL](https://github.com/MMRLApp/MMRL) and allow the **Advanced KernelSU API** |
+A built-in language panel follows the system language by default and also lets
+you pick one manually: 简体中文, 繁體中文, English, 日本語, 한국어, Русский,
+Español, Deutsch, Français, Português.
+
+The diagnostics sheet also shows the current USB debugging state and how many
+ADB host keys are authorized.
 
 ## Build
 
