@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: webui/pnpm-lock.yaml
+
+      - name: Build WebUI
+        run: |
+          pnpm --dir webui install --frozen-lockfile
+          pnpm --dir webui build
+
+      - name: WebUI build is committed
+        run: git diff --exit-code -- webroot/index.html
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build module
+        run: OUT=dist python build.py
+
+      - name: Verify zip
+        run: python tests/check_zip.py dist/*.zip
+
+      - name: Shell syntax
+        run: |
+          for f in *.sh bin/*.sh bin/autousbctl tests/*.sh; do
+            sh -n "$f"
+          done
+
+      - name: Tests
+        run: sh tests/all.sh

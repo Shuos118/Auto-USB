@@ -187,6 +187,8 @@ const state = reactive({
   dir: '',
   disable: '',
   uid: '',
+  adb: '',
+  keys: '',
 })
 
 const loading = ref(true)
@@ -208,6 +210,8 @@ function applyState(data) {
   state.dir = data.dir ?? ''
   state.disable = data.disable ?? ''
   state.uid = data.uid ?? ''
+  state.adb = data.adb ?? ''
+  state.keys = data.keys ?? ''
 }
 
 async function refresh({ silent = false } = {}) {
@@ -378,6 +382,8 @@ const diagnostics = computed(() => [
     daemonRunning.value ? `${t('daemon.running')} (${state.daemon})` : t('daemon.stopped'),
   ],
   [t('diag.usb'), connectionText.value],
+  [t('diag.adb'), state.adb === '1' ? 'ON' : state.adb === '0' ? 'OFF' : '—'],
+  [t('diag.adbKeys'), state.keys || '0'],
   [t('diag.current'), functionsText.value],
   [t('diag.target'), targetFunctionsText.value],
   [t('diag.mode'), `${t('diag.enabled')} · ${labelOf(currentProfile.value)}`],
@@ -515,6 +521,20 @@ function openLog() {
   logSheet.value = true
   refreshLog()
 }
+
+// 日志面板打开时每 2 秒自动刷新，免得用户反复点刷新
+let logTimer = null
+watch(logSheet, (open) => {
+  if (logTimer) {
+    clearInterval(logTimer)
+    logTimer = null
+  }
+  if (open) {
+    logTimer = setInterval(() => {
+      if (!logLoading.value) refreshLog()
+    }, 2000)
+  }
+})
 
 async function refreshLog() {
   logLoading.value = true
@@ -738,6 +758,7 @@ onMounted(() => {
 onBeforeUnmount(() => {
   if (timer) clearInterval(timer)
   if (heartTimer) clearTimeout(heartTimer)
+  if (logTimer) clearInterval(logTimer)
   document.removeEventListener('visibilitychange', onVisibility)
   document.removeEventListener('keydown', onGlobalKeydown)
   document.removeEventListener('click', onDocClick)

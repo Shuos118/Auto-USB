@@ -12,3 +12,5 @@ __pycache__/
 
 webui/node_modules/
 webui/.vite/
+tests/.work/
+tests/.work-fuzz/

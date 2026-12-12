@@ -92,6 +92,12 @@ case "$1" in
       "${p:-0}" "$(usb_link_state)" "$(current_functions_fast)" "$ver" "$dirn" "$dis"
     u=$(id -u 2>/dev/null)
     [ -n "$u" ] && printf ';uid=%s' "$u"
+    adb=$(asettings get global adb_enabled 2>/dev/null)
+    case "$adb" in 0|1) printf ';adb=%s' "$adb" ;; esac
+    k=0
+    [ -r /data/misc/adb/adb_keys ] && k=$(grep -c . /data/misc/adb/adb_keys 2>/dev/null)
+    [ -n "$k" ] || k=0
+    printf ';keys=%s' "$k"
     printf '\n'
     ;;
 
